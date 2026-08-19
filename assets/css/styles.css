@@ -1,0 +1,117 @@
+/* Reinicio básico: quita márgenes por defecto que varían entre navegadores */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  line-height: 1.6;
+  color: #1a1a1a;
+  background-color: #ffffff;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem;
+}
+
+h1 {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+/* Modo oscuro: sigue la preferencia del sistema del visitante */
+@media (prefers-color-scheme: dark) {
+  body {
+    color: #f0f0f0;
+    background-color: #121212;
+  }
+  nav a {
+    color: #ddd;
+  }
+
+  nav [aria-current="page"] {
+    color: #fff;
+  }
+
+  footer {
+    border-top-color: #333;
+    color: #aaa;
+  }
+}
+
+.entradas {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.tarjeta {
+  flex: 1 1 250px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 1.5rem;
+  text-decoration: none;
+  color: inherit;
+}
+
+.tarjeta:hover {
+  border-color: #999;
+}
+.proyecto {
+  margin-top: 2rem;
+  padding-bottom: 2rem;
+  border-bottom: 1px solid #ddd;
+}
+
+.proyecto:last-child {
+  border-bottom: none;
+}
+.proyecto-destacado {
+  display: block;
+  margin: 1.5rem 0 2rem;
+  border-radius: 8px;
+  overflow: hidden;
+  text-decoration: none;
+  border: 1px solid #ddd;
+}
+
+.proyecto-destacado img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.proyecto-destacado .etiqueta {
+  display: block;
+  padding: 0.75rem 1rem;
+  font-weight: 600;
+  color: inherit;
+}
+nav {
+  margin-bottom: 1.5rem;
+  font-size: 0.9rem;
+}
+
+nav a {
+  color: #333;
+  text-decoration: none;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+nav [aria-current="page"] {
+  font-weight: 700;
+  color: #1a1a1a;
+}
+
+footer {
+  margin-top: 3rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid #ddd;
+  font-size: 0.9rem;
+  color: #555;
+}
